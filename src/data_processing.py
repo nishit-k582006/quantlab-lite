@@ -1,6 +1,14 @@
 def clean_tri_data(df):
     df = df.copy()
 
+    #Standardising index name
+
+    df["index_name"] = (
+    df["index_name"]
+    .str.strip()
+    .str.upper()
+)
+
     # Convert dates
     df["Date"] = pd.to_datetime(
         df["Date"],
