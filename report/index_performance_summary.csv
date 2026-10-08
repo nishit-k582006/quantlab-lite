@@ -1,0 +1,7 @@
+index_name,cumulative_return_pct,cagr_pct,annual_volatility_pct,max_drawdown_pct,sharpe_0rf
+NIFTY AUTO,869.69,14.54,21.07,-61.06,0.76
+NIFTY PHARMA,688.41,13.13,17.94,-51.96,0.79
+NIFTY FMCG,672.23,12.99,16.31,-31.99,0.84
+NIFTY BANK,580.55,12.14,22.57,-47.85,0.63
+NIFTY IT,557.4,11.91,21.34,-42.0,0.64
+NIFTY 50,424.51,10.41,16.35,-38.27,0.7
